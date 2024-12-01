@@ -6,7 +6,7 @@
 | 53/tcp      | open  | domain             | Servicio de resolución de nombres (DNS)             | `nslookup <dominio>`                        |
 | 88/tcp      | open  | kerberos-sec       | Protocolo de autenticación de Kerberos               | `kinit <usuario>`                           |
 | 135/tcp     | open  | msrpc              | Protocolo de llamadas a procedimientos remotos (Microsoft RPC) | `rpcclient -U <usuario> <IP>`               |
-| 139/tcp     | open  | netbios-ssn        | Servicio de NetBIOS sobre TCP/IP para sesiones de red | `nmap -p 139 <IP>`                          |
+| 139/tcp     | open  | netbios-ssn        | Servicio de NetBIOS sobre TCP/IP para sesiones de red | `smbclient -L <IP> -U <usuario>`                          |
 | 389/tcp     | open  | ldap               | Protocolo de acceso a directorios (Lightweight Directory Access Protocol) | `ldapsearch -x -H ldap://<IP>`             |
 | 445/tcp     | open  | microsoft-ds       | Protocolo utilizado para compartir archivos e impresoras en redes Windows | `smbclient -L //<IP>`                       |
 | 464/tcp     | open  | kpasswd5           | Protocolo para cambiar contraseñas Kerberos          | `kpasswd <usuario>`                        |
